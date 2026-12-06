@@ -1,0 +1,6 @@
+{
+  "name": "MatematikAjar — Latihan Seleksi Guru Matematika SMA",
+  "description": "Platform latihan soal seleksi guru matematika SMA berisi 5 paket tes kemampuan matematika (150 soal) dan 3 paket tes pedagogik (60 soal) lengkap dengan pembahasan langkah demi langkah.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

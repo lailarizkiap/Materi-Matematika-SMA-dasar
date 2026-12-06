@@ -1,0 +1,242 @@
+import { Question } from '../types/exam';
+
+export const mathBasicPackQuestions: Question[] = [
+  {
+    id: 'mb-q1',
+    number: 1,
+    topic: 'Basic Exponents',
+    difficulty: 'Easy',
+    prompt: 'What is the value of $\\frac{2^3 \\times 2^4}{2^5}$?',
+    options: ['$2$', '$4$', '$8$', '$16$', '$32$'],
+    correctIndex: 1,
+    explanation:
+      'Core Concept: When the bases are the same, multiplying powers adds the exponents ($a^m \\times a^n = a^{m+n}$), while dividing powers subtracts the exponents ($\\frac{a^m}{a^n} = a^{m-n}$).\nStep 1: Simplify the numerator (top) first:\n$2^3 \\times 2^4 = 2^{3 + 4} = 2^7$.\nStep 2: Divide by the denominator (bottom) $2^5$:\n$\\frac{2^7}{2^5} = 2^{7 - 5} = 2^2$.\nStep 3: Compute the final value: $2^2 = 2 \\times 2 = 4$.\nConclusion: The correct answer is $4$ (Option B).',
+  },
+  {
+    id: 'mb-q2',
+    number: 2,
+    topic: 'Radicals',
+    difficulty: 'Easy',
+    prompt: 'The simplified form of $\\sqrt{18} + \\sqrt{8} - \\sqrt{2}$ is ...',
+    options: ['$2\\sqrt{2}$', '$3\\sqrt{2}$', '$4\\sqrt{2}$', '$5\\sqrt{2}$', '$6\\sqrt{2}$'],
+    correctIndex: 2,
+    explanation:
+      'Core Concept: You can only add or subtract radicals when the number inside the square root (the radicand) is identical. Break larger numbers into products containing perfect squares ($4, 9, 16, 25, \\dots$).\nStep 1: Simplify $\\sqrt{18}$:\n$18 = 9 \\times 2$, so $\\sqrt{18} = \\sqrt{9 \\times 2} = \\sqrt{9} \\times \\sqrt{2} = 3\\sqrt{2}$.\nStep 2: Simplify $\\sqrt{8}$:\n$8 = 4 \\times 2$, so $\\sqrt{8} = \\sqrt{4 \\times 2} = \\sqrt{4} \\times \\sqrt{2} = 2\\sqrt{2}$.\nStep 3: Combine like terms (remember $\\sqrt{2}$ means $1\\sqrt{2}$):\n$3\\sqrt{2} + 2\\sqrt{2} - 1\\sqrt{2} = (3 + 2 - 1)\\sqrt{2} = 4\\sqrt{2}$.\nConclusion: The simplified form is $4\\sqrt{2}$ (Option C).',
+  },
+  {
+    id: 'mb-q3',
+    number: 3,
+    topic: 'Basic Logarithms',
+    difficulty: 'Easy',
+    prompt: 'What is the value of $\\log_2 8 + \\log_3 9$?',
+    options: ['$3$', '$4$', '$5$', '$6$', '$7$'],
+    correctIndex: 2,
+    explanation:
+      'Core Concept: A logarithm $\\log_a b = c$ asks, "What power of $a$ equals $b$?" ($a^c = b$). A key property is $\\log_a(a^n) = n$.\nStep 1: Evaluate $\\log_2 8$:\nSince $8 = 2 \\times 2 \\times 2 = 2^3$, we get $\\log_2 8 = \\log_2(2^3) = 3$.\nStep 2: Evaluate $\\log_3 9$:\nSince $9 = 3 \\times 3 = 3^2$, we get $\\log_3 9 = \\log_3(3^2) = 2$.\nStep 3: Add both results together:\n$3 + 2 = 5$.\nConclusion: The value of $\\log_2 8 + \\log_3 9$ is $5$ (Option C).',
+  },
+  {
+    id: 'mb-q4',
+    number: 4,
+    topic: 'Linear Equations',
+    difficulty: 'Easy',
+    prompt: 'What value of $x$ satisfies the equation $3(x - 2) = x + 4$?',
+    options: ['$1$', '$2$', '$3$', '$4$', '$5$'],
+    correctIndex: 4,
+    explanation:
+      'Core Concept: Distribute the number outside the parentheses to every term inside, then gather variable terms ($x$) on one side and constants on the other.\nStep 1: Expand the left-hand side by multiplying $3$ by $x$ and $-2$:\n$3(x) - 3(2) = x + 4 \\iff 3x - 6 = x + 4$.\nStep 2: Subtract $x$ from both sides and add $6$ to both sides:\n$3x - x = 4 + 6$.\nStep 3: Simplify both sides:\n$2x = 10$.\nStep 4: Divide both sides by $2$: $x = \\frac{10}{2} = 5$.\nDouble Check: Left side $3(5 - 2) = 3(3) = 9$, right side $5 + 4 = 9$ (Matches!).\nConclusion: The value is $x = 5$ (Option E).',
+  },
+  {
+    id: 'mb-q5',
+    number: 5,
+    topic: 'Linear Systems (2 Variables)',
+    difficulty: 'Easy',
+    prompt: 'Given the system of equations $x + y = 10$ and $x - y = 4$, what is the value of $2x + y$?',
+    options: ['$11$', '$13$', '$15$', '$17$', '$19$'],
+    correctIndex: 3,
+    explanation:
+      'Core Concept: Use the elimination method (cancel one variable by adding or subtracting the two equations).\nStep 1: Add both equations directly to eliminate $y$ (since $+y + (-y) = 0$):\n$(x + y) + (x - y) = 10 + 4 \\iff 2x = 14 \\implies x = \\frac{14}{2} = 7$.\nStep 2: Find $y$ by substituting $x = 7$ into the first equation $x + y = 10$:\n$7 + y = 10 \\implies y = 10 - 7 = 3$.\nStep 3: Evaluate the target expression $2x + y$:\n$2(7) + 3 = 14 + 3 = 17$.\nConclusion: The value of $2x + y$ is $17$ (Option D).',
+  },
+  {
+    id: 'mb-q6',
+    number: 6,
+    topic: 'Quadratic Equations',
+    difficulty: 'Easy',
+    prompt: 'If $x_1$ and $x_2$ are the roots of the quadratic equation $x^2 - 5x + 6 = 0$, what is the value of $x_1 + x_2$?',
+    options: ['$-6$', '$-5$', '$1$', '$5$', '$6$'],
+    correctIndex: 3,
+    explanation:
+      'Core Concept: You can either factor the quadratic directly or use Vieta\'s sum-of-roots formula $x_1 + x_2 = -\\frac{b}{a}$.\nMethod 1 (Factoring):\nStep 1: Find two numbers whose product is $+6$ and sum is $-5$. They are $-2$ and $-3$ (because $(-2)(-3) = +6$ and $-2 + (-3) = -5$).\nStep 2: Factor as $(x - 2)(x - 3) = 0$, giving roots $x_1 = 2$ and $x_2 = 3$.\nStep 3: Add the roots: $2 + 3 = 5$.\nMethod 2 (Vieta\'s Shortcut): For $1x^2 - 5x + 6 = 0$ ($a = 1, b = -5, c = 6$), $x_1 + x_2 = -\\frac{-5}{1} = 5$.\nConclusion: The sum of the roots is $5$ (Option D).',
+  },
+  {
+    id: 'mb-q7',
+    number: 7,
+    topic: 'Linear Functions',
+    difficulty: 'Easy',
+    prompt: 'Given the function $f(x) = 3x - 5$. If $f(a) = 10$, what is the value of $a$?',
+    options: ['$2$', '$3$', '$4$', '$5$', '$6$'],
+    correctIndex: 3,
+    explanation:
+      'Core Concept: The notation $f(a)$ means replacing $x$ in the formula $f(x)$ with $a$.\nStep 1: Substitute $x = a$ into $f(x) = 3x - 5$ to get $f(a) = 3a - 5$.\nStep 2: Since $f(a) = 10$, set them equal:\n$3a - 5 = 10$.\nStep 3: Add $5$ to both sides:\n$3a = 10 + 5 \\iff 3a = 15$.\nStep 4: Divide both sides by $3$: $a = \\frac{15}{3} = 5$.\nConclusion: The value is $a = 5$ (Option D).',
+  },
+  {
+    id: 'mb-q8',
+    number: 8,
+    topic: 'Matrix Operations',
+    difficulty: 'Easy',
+    prompt: 'Given matrices $A = \\begin{pmatrix} 2 & 3 \\\\ 1 & 4 \\end{pmatrix}$ and $B = \\begin{pmatrix} 1 & -1 \\\\ 2 & 0 \\end{pmatrix}$, what is $A + 2B$?',
+    options: [
+      '$\\begin{pmatrix} 3 & 2 \\\\ 3 & 4 \\end{pmatrix}$',
+      '$\\begin{pmatrix} 4 & 1 \\\\ 5 & 4 \\end{pmatrix}$',
+      '$\\begin{pmatrix} 4 & 2 \\\\ 5 & 4 \\end{pmatrix}$',
+      '$\\begin{pmatrix} 3 & 1 \\\\ 5 & 4 \\end{pmatrix}$',
+      '$\\begin{pmatrix} 4 & 5 \\\\ 5 & 4 \\end{pmatrix}$',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Core Concept: Scalar multiplication $2B$ multiplies every entry of matrix $B$ by $2$. Matrix addition adds corresponding entries (same row and column).\nStep 1: Compute $2B$ first:\n$2B = 2 \\begin{pmatrix} 1 & -1 \\\\ 2 & 0 \\end{pmatrix} = \\begin{pmatrix} 2\\times 1 & 2\\times (-1) \\\\ 2\\times 2 & 2\\times 0 \\end{pmatrix} = \\begin{pmatrix} 2 & -2 \\\\ 4 & 0 \\end{pmatrix}$.\nStep 2: Add $A + 2B$ entry by entry:\n• Top-left: $2 + 2 = 4$\n• Top-right: $3 + (-2) = 1$\n• Bottom-left: $1 + 4 = 5$\n• Bottom-right: $4 + 0 = 4$\nConclusion: The resulting matrix is $\\begin{pmatrix} 4 & 1 \\\\ 5 & 4 \\end{pmatrix}$ (Option B).',
+  },
+  {
+    id: 'mb-q9',
+    number: 9,
+    topic: 'Matrix Determinants',
+    difficulty: 'Easy',
+    prompt: 'What is the determinant of the matrix $M = \\begin{pmatrix} 5 & 2 \\\\ 3 & 4 \\end{pmatrix}$?',
+    options: ['$10$', '$12$', '$14$', '$20$', '$26$'],
+    correctIndex: 2,
+    explanation:
+      'Core Concept: For a $2 \\times 2$ matrix $\\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix}$, the determinant is calculated as $\\det = (a \\times d) - (b \\times c)$.\nStep 1: Multiply the main diagonal (top-left to bottom-right): $5 \\times 4 = 20$.\nStep 2: Multiply the secondary diagonal (top-right to bottom-left): $2 \\times 3 = 6$.\nStep 3: Subtract the second product from the first: $20 - 6 = 14$.\nConclusion: The determinant of matrix $M$ is $14$ (Option C).',
+  },
+  {
+    id: 'mb-q10',
+    number: 10,
+    topic: 'Arithmetic Sequences',
+    difficulty: 'Easy',
+    prompt: 'Consider the sequence $4, 7, 10, 13, \\dots$. What is the $10$th term of this sequence?',
+    options: ['$28$', '$30$', '$31$', '$34$', '$37$'],
+    correctIndex: 2,
+    explanation:
+      'Core Concept: In an arithmetic sequence, the difference between consecutive terms (common difference $d$) is constant. The $n$th term formula is $a_n = a_1 + (n - 1)d$.\nStep 1: Identify the first term and common difference:\n• First term $a_1 = 4$.\n• Common difference $d = 7 - 4 = 3$ (check: $10 - 7 = 3$, constant!).\nStep 2: Substitute $n = 10$, $a_1 = 4$, and $d = 3$ into the formula:\n$a_{10} = 4 + (10 - 1)(3) = 4 + 9 \\times 3$.\nStep 3: Multiply before adding: $a_{10} = 4 + 27 = 31$.\nConclusion: The $10$th term is $31$ (Option C).',
+  },
+  {
+    id: 'mb-q11',
+    number: 11,
+    topic: 'Geometric Sequences',
+    difficulty: 'Easy',
+    prompt: 'What is the $6$th term of the geometric sequence $3, 6, 12, 24, \\dots$?',
+    options: ['$48$', '$64$', '$72$', '$96$', '$192$'],
+    correctIndex: 3,
+    explanation:
+      'Core Concept: In a geometric sequence, the ratio between consecutive terms (common ratio $r$) is constant, with $n$th term formula $a_n = a_1 \\cdot r^{n - 1}$.\nStep 1: Identify $a_1$ and $r$:\n• First term $a_1 = 3$.\n• Common ratio $r = \\frac{a_2}{a_1} = \\frac{6}{3} = 2$ (each step multiplies by $2$).\nStep 2: Compute $a_6$ using the formula:\n$a_6 = 3 \\times 2^{6 - 1} = 3 \\times 2^5$.\nStep 3: Since $2^5 = 2 \\times 2 \\times 2 \\times 2 \\times 2 = 32$, we get $a_6 = 3 \\times 32 = 96$.\n(Or extend manually from the 4th term: $24 \\to 48 \\text{ (5th)} \\to 96 \\text{ (6th)}$.)\nConclusion: The $6$th term is $96$ (Option D).',
+  },
+  {
+    id: 'mb-q12',
+    number: 12,
+    topic: 'Special Angle Trigonometry',
+    difficulty: 'Easy',
+    prompt: 'What is the value of $\\sin 30^\\circ + \\cos 60^\\circ + \\tan 45^\\circ$?',
+    options: ['$1$', '$\\frac{3}{2}$', '$2$', '$\\frac{5}{2}$', '$3$'],
+    correctIndex: 2,
+    explanation:
+      'Core Concept: Recall the exact trigonometric values for special angles ($0^\\circ, 30^\\circ, 45^\\circ, 60^\\circ, 90^\\circ$).\nStep 1: Write each value separately:\n• $\\sin 30^\\circ = \\frac{1}{2}$\n• $\\cos 60^\\circ = \\frac{1}{2}$\n• $\\tan 45^\\circ = 1$\nStep 2: Add all three values together:\n$\\frac{1}{2} + \\frac{1}{2} + 1 = 1 + 1 = 2$.\nConclusion: The value of the expression is $2$ (Option C).',
+  },
+  {
+    id: 'mb-q13',
+    number: 13,
+    topic: 'Right Triangle Trigonometry',
+    difficulty: 'Easy',
+    prompt: 'Triangle $ABC$ has a right angle at $B$, with $AB = 4\\text{ cm}$ and $BC = 3\\text{ cm}$. What is the value of $\\sin A$?',
+    options: ['$\\frac{3}{5}$', '$\\frac{4}{5}$', '$\\frac{3}{4}$', '$\\frac{4}{3}$', '$\\frac{5}{3}$'],
+    correctIndex: 0,
+    explanation:
+      'Core Concept: In a right triangle, the sine of angle $A$ is the ratio of the side opposite angle $A$ to the hypotenuse (SOH: Sine = Opposite / Hypotenuse).\nStep 1: Since the right angle is at $B$, the hypotenuse is $AC$. Find $AC$ using the Pythagorean theorem:\n$AC = \\sqrt{AB^2 + BC^2} = \\sqrt{4^2 + 3^2} = \\sqrt{16 + 9} = \\sqrt{25} = 5\\text{ cm}$.\nStep 2: Identify the side opposite angle $A$, which is $BC = 3\\text{ cm}$.\nStep 3: Compute $\\sin A = \\frac{\\text{Opposite}}{\\text{Hypotenuse}} = \\frac{BC}{AC} = \\frac{3}{5}$.\nConclusion: The value of $\\sin A$ is $\\frac{3}{5}$ (Option A).',
+  },
+  {
+    id: 'mb-q14',
+    number: 14,
+    topic: 'Equation of a Circle',
+    difficulty: 'Easy',
+    prompt: 'What is the equation of the circle centered at the origin $O(0, 0)$ with radius $6$?',
+    options: [
+      '$x^2 + y^2 = 6$',
+      '$x^2 + y^2 = 12$',
+      '$x^2 + y^2 = 18$',
+      '$x^2 + y^2 = 36$',
+      '$x^2 - y^2 = 36$',
+    ],
+    correctIndex: 3,
+    explanation:
+      'Core Concept: The standard equation of a circle centered at the origin $O(0, 0)$ with radius $r$ is $x^2 + y^2 = r^2$ (remember to square the radius!).\nStep 1: We are given $r = 6$.\nStep 2: Square the radius: $r^2 = 6^2 = 6 \\times 6 = 36$.\nStep 3: Substitute into the standard equation: $x^2 + y^2 = 36$.\nConclusion: The circle equation is $x^2 + y^2 = 36$ (Option D).',
+  },
+  {
+    id: 'mb-q15',
+    number: 15,
+    topic: 'Basic Algebraic Limits',
+    difficulty: 'Easy',
+    prompt: 'What is the value of $\\lim_{x \\to 2} (3x^2 - 4x + 5)$?',
+    options: ['$5$', '$7$', '$9$', '$11$', '$15$'],
+    correctIndex: 2,
+    explanation:
+      'Core Concept: The first step for evaluating any limit is direct substitution. If the result is not an indeterminate form (such as $\\frac{0}{0}$), that value is immediately the answer.\nStep 1: Substitute $x = 2$ into $3x^2 - 4x + 5$:\n$3(2)^2 - 4(2) + 5$.\nStep 2: Compute exponents and multiplication first:\n$3(4) - 8 + 5 = 12 - 8 + 5$.\nStep 3: Add and subtract from left to right: $4 + 5 = 9$.\nConclusion: The limit is $9$ (Option C).',
+  },
+  {
+    id: 'mb-q16',
+    number: 16,
+    topic: 'Basic Derivatives',
+    difficulty: 'Easy',
+    prompt: 'Given $f(x) = 2x^3 - 5x^2 + 4x - 7$, what is the value of $f\'(2)$?',
+    options: ['$4$', '$6$', '$8$', '$10$', '$12$'],
+    correctIndex: 2,
+    explanation:
+      'Core Concept: Power rule for derivatives: if $y = a x^n$, then $y\' = a \\cdot n \\cdot x^{n - 1}$. The derivative of a constant ($-7$) is $0$.\nStep 1: Differentiate $f(x) = 2x^3 - 5x^2 + 4x - 7$ term by term:\n• Derivative of $2x^3 = 2(3)x^{3-1} = 6x^2$\n• Derivative of $-5x^2 = -5(2)x^{2-1} = -10x$\n• Derivative of $+4x = 4$\n• Derivative of $-7 = 0$\nThus, $f\'(x) = 6x^2 - 10x + 4$.\nStep 2: Substitute $x = 2$ into $f\'(x)$:\n$f\'(2) = 6(2)^2 - 10(2) + 4 = 6(4) - 20 + 4 = 24 - 20 + 4 = 8$.\nConclusion: The value of $f\'(2)$ is $8$ (Option C).',
+  },
+  {
+    id: 'mb-q17',
+    number: 17,
+    topic: 'Basic Indefinite Integrals',
+    difficulty: 'Easy',
+    prompt: 'Evaluate $\\int (6x^2 + 4x - 3)\\,dx$.',
+    options: [
+      '$12x + 4 + C$',
+      '$2x^3 + 2x^2 - 3x + C$',
+      '$3x^3 + 2x^2 - 3x + C$',
+      '$2x^3 + 4x^2 - 3x + C$',
+      '$6x^3 + 4x^2 - 3x + C$',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Core Concept: Integration is the reverse of differentiation, using the power rule $\\int a x^n\\,dx = \\frac{a}{n + 1}x^{n + 1} + C$. Always include the constant of integration $+C$ for indefinite integrals.\nStep 1: Integrate term by term:\n• $\\int 6x^2\\,dx = \\frac{6}{2 + 1}x^{2 + 1} = \\frac{6}{3}x^3 = 2x^3$\n• $\\int 4x^1\\,dx = \\frac{4}{1 + 1}x^{1 + 1} = \\frac{4}{2}x^2 = 2x^2$\n• $\\int (-3)\\,dx = -3x$\nStep 2: Combine all terms and add $+ C$:\n$2x^3 + 2x^2 - 3x + C$.\nCheck by Differentiating: The derivative of $2x^3 + 2x^2 - 3x + C$ is $6x^2 + 4x - 3$.\nConclusion: The answer is $2x^3 + 2x^2 - 3x + C$ (Option B).',
+  },
+  {
+    id: 'mb-q18',
+    number: 18,
+    topic: 'Basic Definite Integrals',
+    difficulty: 'Easy',
+    prompt: 'What is the value of $\\int_1^3 2x\\,dx$?',
+    options: ['$4$', '$6$', '$8$', '$9$', '$10$'],
+    correctIndex: 2,
+    explanation:
+      'Core Concept: To evaluate a definite integral $\\int_a^b f(x)\\,dx$, first find an antiderivative $F(x)$, then subtract its values at the upper and lower limits: $F(b) - F(a)$.\nStep 1: Find the antiderivative of $2x$:\n$\\int 2x\\,dx = \\frac{2}{1 + 1}x^{1 + 1} = \\frac{2}{2}x^2 = x^2$.\nStep 2: Substitute the upper limit $x = 3$ and lower limit $x = 1$:\n$\\left[x^2\\right]_1^3 = (3)^2 - (1)^2$.\nStep 3: Compute the difference: $9 - 1 = 8$.\nConclusion: The definite integral equals $8$ (Option C).',
+  },
+  {
+    id: 'mb-q19',
+    number: 19,
+    topic: 'Basic Statistics',
+    difficulty: 'Easy',
+    prompt: 'What is the arithmetic mean (average) of the dataset $6, 8, 10, 7, 9$?',
+    options: ['$7$', '$7.5$', '$8$', '$8.5$', '$9$'],
+    correctIndex: 2,
+    explanation:
+      'Core Concept: The mean is calculated by adding all data values together and dividing by the number of values: $\\bar{x} = \\frac{\\text{Sum of all values}}{\\text{Number of values}}$.\nStep 1: Add all data values:\n$6 + 8 + 10 + 7 + 9 = 40$.\nStep 2: Count how many values there are: $5$ numbers.\nStep 3: Divide the sum by the count:\n$\\bar{x} = \\frac{40}{5} = 8$.\nConclusion: The mean of the dataset is $8$ (Option C).',
+  },
+  {
+    id: 'mb-q20',
+    number: 20,
+    topic: 'Basic Probability',
+    difficulty: 'Easy',
+    prompt: 'A fair six-sided die is rolled once. What is the probability of rolling an even number?',
+    options: ['$\\frac{1}{6}$', '$\\frac{1}{3}$', '$\\frac{1}{2}$', '$\\frac{2}{3}$', '$\\frac{5}{6}$'],
+    correctIndex: 2,
+    explanation:
+      'Core Concept: The probability of an event $A$ is $P(A) = \\frac{n(A)}{n(S)}$, where $n(A)$ is the number of favorable outcomes and $n(S)$ is the total number of possible outcomes (sample space).\nStep 1: List all possible outcomes (sample space $S$):\n$S = \\{1, 2, 3, 4, 5, 6\\}$, so $n(S) = 6$.\nStep 2: List the even-number outcomes ($A$):\n$A = \\{2, 4, 6\\}$, so $n(A) = 3$.\nStep 3: Compute and simplify the fraction:\n$P(A) = \\frac{3}{6} = \\frac{1}{2}$ (divide numerator and denominator by $3$).\nConclusion: The probability of rolling an even number is $\\frac{1}{2}$ (Option C).',
+  },
+];
